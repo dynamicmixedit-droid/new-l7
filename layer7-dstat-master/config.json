@@ -1,0 +1,12 @@
+{
+    "site": {
+        "port": 80
+    },
+    "websocket": {
+        "port": 8080
+    },
+    "cloudflare": {
+        "enabled": true,
+        "https_redirect": true
+    }
+}
